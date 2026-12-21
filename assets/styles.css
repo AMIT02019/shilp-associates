@@ -792,7 +792,7 @@ h1, h2, h3, h4, h5, h6 {
 
 /* Why Choose Grid */
 .why-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px; margin-top: 16px; }
-.why-item { flex: 1 1 230px; max-width: 260px; background: #fff; border: 1px solid var(--clr-border); padding: 28px 24px; border-radius: 2px; transition: all .3s ease; }
+.why-item { flex: 0 1 236px; background: #fff; border: 1px solid var(--clr-border); padding: 28px 24px; border-radius: 2px; transition: all .3s ease; }
 .why-item:hover { border-color: var(--color-navy); transform: translateY(-3px); box-shadow: var(--shadow-sm); }
 .why-item i { color: var(--color-gold); font-size: 1.4rem; margin-bottom: 12px; display: block; }
 .why-item h4 { font-family: var(--font-heading); font-size: 1rem; font-weight: 600; color: var(--color-charcoal); }
