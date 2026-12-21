@@ -968,11 +968,11 @@ h1, h2, h3, h4, h5, h6 {
   transform: scale(1.03);
 }
 .founder-info {
-  padding: 22px 20px 24px;
+  padding: 24px 24px 26px;
   display: flex;
   flex-direction: column;
   flex-grow: 1;
-  text-align: center;
+  text-align: left;
 }
 .founder-name {
   font-family: var(--font-heading);
@@ -1000,21 +1000,23 @@ h1, h2, h3, h4, h5, h6 {
   border-top: 1px solid #edf0f5;
 }
 .founder-credentials span {
-  font-size: 0.84rem;
+  font-size: 0.85rem;
   color: #555e6d;
   font-family: var(--font-body);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  line-height: 1.35;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 10px;
+  text-align: left;
+  line-height: 1.45;
 }
 .founder-credentials span i {
-  color: var(--color-navy);
-  font-size: 0.8rem;
+  color: var(--color-gold);
+  font-size: 0.85rem;
   width: 16px;
   text-align: center;
   flex-shrink: 0;
+  margin-top: 3px;
 }
 
 /* ==========================================================================
