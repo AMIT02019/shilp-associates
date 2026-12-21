@@ -1089,12 +1089,15 @@ h1, h2, h3, h4, h5, h6 {
   background: linear-gradient(145deg, var(--color-navy) 0%, #163b61 100%);
 }
 .team-photo.placeholder span { font-family: var(--font-heading); font-size: 2.25rem; color: #fff; font-weight: 600; letter-spacing: 0.05em; }
-.team-name { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; color: var(--color-charcoal); margin-bottom: 2px; transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1), color .25s ease; }
-.team-role { font-size: .85rem; color: var(--color-gold); font-family: var(--font-heading); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 8px; transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1) .08s; }
-.team-meta { font-size: .8rem; color: var(--clr-muted); font-family: var(--font-body); margin-bottom: 10px; transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1) .16s; }
-.team-card:hover .team-name { transform: translateX(6px); color: var(--color-navy); }
-.team-card:hover .team-role { transform: translateX(6px); }
-.team-card:hover .team-meta { transform: translateX(6px); }
+.team-name { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; color: var(--color-charcoal); margin-bottom: 2px; opacity: 0; transform: translateX(-16px); transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1), opacity .35s ease, color .25s ease; }
+.team-role { font-size: .85rem; color: var(--color-gold); font-family: var(--font-heading); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 8px; opacity: 0; transform: translateX(-16px); transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1) .12s, opacity .35s ease .12s; }
+.team-meta { font-size: .8rem; color: var(--clr-muted); font-family: var(--font-body); margin-bottom: 10px; opacity: 0; transform: translateX(-16px); transition: transform .35s cubic-bezier(0.16, 1, 0.3, 1) .24s, opacity .35s ease .24s; }
+.team-card:hover .team-name { opacity: 1; transform: translateX(0); color: var(--color-navy); }
+.team-card:hover .team-role { opacity: 1; transform: translateX(0); }
+.team-card:hover .team-meta { opacity: 1; transform: translateX(0); }
+@media (hover: none) {
+  .team-name, .team-role, .team-meta { opacity: 1; transform: none; }
+}
 .team-bio { display: none; }
 
 /* ==========================================================================
