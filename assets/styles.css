@@ -938,19 +938,19 @@ h1, h2, h3, h4, h5, h6 {
 .founders-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 28px;
-  max-width: 1080px;
+  gap: 32px;
+  max-width: 100%;
   margin: 0 auto;
 }
 @media (max-width: 960px) {
   .founders-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 640px) {
-  .founders-grid { grid-template-columns: 1fr; max-width: 380px; }
+  .founders-grid { grid-template-columns: 1fr; max-width: 420px; }
 }
 .founder-card {
   position: relative;
-  aspect-ratio: 9 / 10;
+  aspect-ratio: 3 / 3.8;
   border-radius: 6px;
   overflow: hidden;
   display: flex;
