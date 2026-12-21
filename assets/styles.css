@@ -1076,7 +1076,7 @@ h1, h2, h3, h4, h5, h6 {
 .team-name { font-family: var(--font-heading); font-size: 1.05rem; font-weight: 600; color: var(--color-charcoal); margin-bottom: 2px; }
 .team-role { font-size: .85rem; color: var(--color-gold); font-family: var(--font-heading); font-weight: 600; text-transform: uppercase; letter-spacing: .03em; margin-bottom: 8px; }
 .team-meta { font-size: .8rem; color: var(--clr-muted); font-family: var(--font-body); margin-bottom: 10px; }
-.team-bio { font-size: .88rem; color: var(--clr-muted); font-family: var(--font-body); line-height: 1.6; }
+.team-bio { display: none; }
 
 /* ==========================================================================
    PORTFOLIO GRID + FILTERS
