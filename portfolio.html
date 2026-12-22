@@ -153,8 +153,23 @@
 <!-- Lightbox -->
 <div class="site-lightbox" id="siteLightbox">
   <div class="lightbox-content">
-    <button class="lightbox-close" id="lightboxClose">&times;</button>
-    <img class="lightbox-img" id="lightboxImg" src="" alt="Project Expanded View">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <div class="lightbox-split-card">
+      <div class="lightbox-split-img-wrap">
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Project Expanded View" style="max-height:none; border-radius:0;">
+      </div>
+      <div class="lightbox-split-info">
+        <span class="lightbox-proj-cat" id="lightboxCat">Project</span>
+        <h3 class="lightbox-proj-title" id="lightboxTitle">Project Details</h3>
+        <div class="lightbox-tabs-grid">
+          <button class="lightbox-tab-btn active" data-tab="desc">Description</button>
+          <button class="lightbox-tab-btn" data-tab="location">Location</button>
+          <button class="lightbox-tab-btn" data-tab="area">Construction Area</button>
+          <button class="lightbox-tab-btn" data-tab="client">Client</button>
+        </div>
+        <div class="lightbox-tab-panel" id="lightboxPanel"></div>
+      </div>
+    </div>
   </div>
 </div>
 

@@ -169,15 +169,55 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Lightbox
+  // Lightbox (with split info panel on portfolio)
   const lightbox = document.getElementById("siteLightbox");
   const lightboxImg = document.getElementById("lightboxImg");
+  const lightboxCat = document.getElementById("lightboxCat");
+  const lightboxTitle = document.getElementById("lightboxTitle");
+  const lightboxPanel = document.getElementById("lightboxPanel");
+  let currentProjectData = {};
+
   if (lightbox) {
+    const tabBtns = lightbox.querySelectorAll(".lightbox-tab-btn");
+    const renderTab = (tabKey) => {
+      if (!lightboxPanel) return;
+      lightboxPanel.textContent = currentProjectData[tabKey] || "";
+      tabBtns.forEach(b => b.classList.toggle("active", b.getAttribute("data-tab") === tabKey));
+    };
+    tabBtns.forEach(btn => {
+      btn.addEventListener("click", () => renderTab(btn.getAttribute("data-tab")));
+    });
+
     document.querySelectorAll(".lightbox-trigger, .portfolio-card").forEach(el => {
       el.addEventListener("click", () => {
         const src = el.getAttribute("data-lightbox");
         if (!src) return;
         lightboxImg.src = src;
+
+        if (lightboxTitle && lightboxPanel) {
+          const catEl = el.querySelector(".portfolio-cat, .building-tag");
+          const nameEl = el.querySelector(".portfolio-name, .building-title");
+          const cat = el.getAttribute("data-cat") || (catEl ? catEl.textContent.trim() : "Project");
+          const rawName = el.getAttribute("data-title") || (nameEl ? nameEl.textContent.trim() : el.querySelector("img")?.alt || "Project Details");
+
+          lightboxCat.textContent = cat;
+          lightboxTitle.textContent = rawName;
+
+          const parts = rawName.split(/—|,|-/).map(s => s.trim()).filter(Boolean);
+          const inferredLoc = el.getAttribute("data-location") || (parts.length > 1 ? parts[parts.length - 1] : "Mumbai / Pune, Maharashtra");
+          const inferredArea = el.getAttribute("data-area") || (rawName.match(/\d[\d,]*\s*sq\.?\s*m/i)?.[0] || "Custom Redevelopment / Design Scope");
+          const inferredClient = el.getAttribute("data-client") || parts[0] || "Private / Co-operative Housing Society";
+          const inferredDesc = el.getAttribute("data-desc") || `${rawName} — delivered by Shilp Associates under ${cat}, integrating architectural precision, statutory compliance, and disciplined execution.`;
+
+          currentProjectData = {
+            desc: inferredDesc,
+            location: inferredLoc,
+            area: inferredArea,
+            client: inferredClient
+          };
+          renderTab("desc");
+        }
+
         lightbox.classList.add("active");
       });
     });
