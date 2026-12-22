@@ -3449,3 +3449,13 @@ body.nav-locked {
   }
 }
 
+
+#lightboxPanel li {
+  display: block;
+  line-height: 1.65;
+  padding-left: 18px;
+}
+#lightboxPanel li strong {
+  color: var(--color-navy-dark);
+  margin-right: 6px;
+}
