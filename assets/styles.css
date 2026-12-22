@@ -1390,28 +1390,31 @@ h1, h2, h3, h4, h5, h6 {
 .pune-filter-bar {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  justify-content: center;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px 28px;
+  box-shadow: 0 8px 30px rgba(5, 38, 77, 0.06);
   margin-bottom: 40px;
 }
 .pune-filter-btn {
-  background: #ffffff;
-  border: 1px solid var(--clr-border);
-  color: var(--color-charcoal);
+  background: transparent;
+  border: none;
+  color: var(--color-navy);
   font-family: var(--font-heading);
-  font-size: 0.85rem;
-  font-weight: 600;
-  padding: 10px 20px;
-  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: 6px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: all 0.25s ease;
 }
 .pune-filter-btn:hover,
 .pune-filter-btn.active {
   background: var(--color-navy);
   color: #ffffff;
-  border-color: var(--color-navy);
-  box-shadow: var(--shadow-sm);
 }
 
 /* Bento Grid System */
