@@ -796,9 +796,9 @@ h1, h2, h3, h4, h5, h6 {
 .why-item .check-list { grid-template-columns: 1fr; gap: 10px; }
 .pmc-phases-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; margin-top: 16px; }
 .pmc-phases-grid .why-item { flex: none; max-width: none; padding: 28px 22px; }
-.pmc-phases-grid .check-list i { display: none; }
-.pmc-phases-grid .check-list li { position: relative; padding-left: 16px; }
-.pmc-phases-grid .check-list li::before { content: ''; position: absolute; left: 0; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--color-gold); }
+.check-list i { display: none !important; }
+.check-list li { position: relative; padding-left: 16px; }
+.check-list li::before { content: ''; position: absolute; left: 0; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--color-gold); }
 @media (max-width: 1024px) { .why-item { flex: 0 1 calc(50% - 12px); } .pmc-phases-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .why-item { flex: 1 1 100%; } .pmc-phases-grid { grid-template-columns: 1fr; } }
 .why-item:hover { border-color: var(--color-navy); transform: translateY(-3px); box-shadow: var(--shadow-sm); }
